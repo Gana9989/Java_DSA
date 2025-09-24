@@ -1,0 +1,10 @@
+{
+  "code-runner.runInTerminal": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "kiroAgent.configureMCP": "Disabled",
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java"
+  }
+}

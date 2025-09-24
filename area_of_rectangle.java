@@ -1,0 +1,15 @@
+import java.util.*;
+public class area_of_rectangle {
+
+    public static void main(String[] args) {
+        double length, width;
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter length(l): ");
+        length = sc.nextDouble();
+        System.out.print("Enter width(w): ");
+        width = sc.nextDouble();
+        double area = length * width;
+        System.out.println("Area of Rectangle: " + area);
+        sc.close();
+    }
+}
